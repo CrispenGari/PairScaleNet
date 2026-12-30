@@ -24,14 +24,27 @@ Both variants use a convolutional stem, four stages of PairScaleBlocks, global a
 
 ### PairScaleBlock
 
-Two successive 3 × 3 depthwise convolutions produce a local feature map $L$ and a wider-context map $C$. The block pools their absolute difference and learns a gate $g$ for each channel.
+### PairScaleBlock
+
+Two successive 3 × 3 depthwise convolutions produce a local
+feature map $L$ and a wider-context feature map $C$.
+
+#### 1. Adaptive Channel Gating
 
 ```math
-g = \sigma\!\left(\operatorname{Conv}_{1\times1}\left(\operatorname{GAP}(|C-L|)\right)\right)
+g = \sigma\left(\mathrm{Conv}_{1 \times 1}\left(\mathrm{GAP}(|C - L|)\right)\right)
 ```
 
+#### 2. Feature Fusion
+
 ```math
-F = L + g \odot (C-L), \qquad Y = X + \operatorname{Mix}(F)
+F = L + g \odot (C - L)
+```
+
+#### 3. Residual Connection
+
+```math
+Y = X + \mathrm{Mix}(F)
 ```
 
 A gate near zero favours local detail. A gate near one favours wider context. The block then mixes channels with pointwise convolutions and adds the original input $X$ through a residual connection.
