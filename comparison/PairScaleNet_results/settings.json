@@ -1,0 +1,24 @@
+{
+  "epochs": 6,
+  "batch_size": 128,
+  "classes": [
+    "NORMAL",
+    "PNEUMONIA"
+  ],
+  "optimizer": "AdamW defaults",
+  "input_size": 224,
+  "output_dim": 1,
+  "train": "7be5b89feb535016d18a017199877611c7bbb7d9af228754774e1889edc6bf71",
+  "validation": "9dd6c53531733e9846d58cd50f9494d8b6e7f4451917448f5b9b0382eff65e4a",
+  "mean": [
+    0.4767055809497833,
+    0.4767055809497833,
+    0.4767055809497833
+  ],
+  "std": [
+    0.22956140339374542,
+    0.22956140339374542,
+    0.22956140339374542
+  ],
+  "transform": "Compose(\n    Resize(size=(224, 224), interpolation=bilinear, max_size=None, antialias=True)\n    RandomAffine(degrees=[-5.0, 5.0], translate=(0.02, 0.02), scale=(0.95, 1.05), interpolation=bilinear)\n    RandomApply(\n    p=0.5\n    ColorJitter(brightness=(0.9, 1.1), contrast=(0.9, 1.1), saturation=None, hue=None)\n)\n    ToTensor()\n    Normalize(mean=tensor([0.4767, 0.4767, 0.4767]), std=tensor([0.2296, 0.2296, 0.2296]))\n)"
+}
