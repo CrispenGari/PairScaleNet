@@ -1,0 +1,678 @@
+{
+  "covid": {
+    "key": "covid",
+    "receipt": {
+      "ref": "mohammadrahimzadeh/covidctset-a-large-covid19-ct-scans-dataset",
+      "version": 3,
+      "licence_seen": "Attribution 4.0 International (CC BY 4.0)",
+      "checked_at": "2026-12-29T16:09:51.538287+00:00",
+      "updated": "2022-03-07T16:12:45.29Z"
+    },
+    "counts": {
+      "chest_ct_covid19": 2282,
+      "lung_ct_normal": 9776
+    },
+    "saved": 3600,
+    "rejected": {
+      "repeated_pixels": 93
+    }
+  },
+  "pneumonia": {
+    "key": "pneumonia",
+    "receipt": {
+      "ref": "paultimothymooney/chest-xray-pneumonia",
+      "version": 2,
+      "licence_seen": "Other (specified in description)",
+      "checked_at": "2026-12-29T19:33:09.654054+00:00",
+      "updated": "2018-03-24T19:41:59.603Z"
+    },
+    "counts": {
+      "pediatric_chest_xray_normal": 1583,
+      "pediatric_chest_xray_pneumonia_bacterial": 2780,
+      "pediatric_chest_xray_pneumonia_viral": 1493
+    },
+    "saved": 4864,
+    "rejected": {
+      "repeated_pixels": 22
+    }
+  },
+  "tb": {
+    "key": "tb",
+    "receipt": {
+      "ref": "vbookshelf/tbx11k-simplified",
+      "version": 1,
+      "licence_seen": "Attribution 4.0 International (CC BY 4.0)",
+      "checked_at": "2026-12-29T18:19:45.313699+00:00",
+      "updated": "2023-02-08T02:54:20.103Z"
+    },
+    "counts": {
+      "chest_xray_no_finding": 3800,
+      "chest_xray_tuberculosis": 799
+    },
+    "saved": 2599,
+    "rejected": {}
+  },
+  "lung": {
+    "key": "lung",
+    "receipt": {
+      "ref": "hamdallak/the-iqothnccd-lung-cancer-dataset",
+      "version": 1,
+      "licence_seen": "CC0: Public Domain",
+      "checked_at": "2026-12-29T18:28:59.238384+00:00",
+      "updated": "2020-05-24T16:36:02.267Z"
+    },
+    "counts": {
+      "lung_ct_benign": 120,
+      "lung_ct_cancer_malignant": 561,
+      "lung_ct_normal": 416
+    },
+    "saved": 1054,
+    "rejected": {
+      "repeated_pixels": 43
+    }
+  },
+  "fracture": {
+    "key": "fracture",
+    "receipt": {
+      "ref": "jasonroggy/grazpedwri-dx",
+      "version": 1,
+      "licence_seen": "CC0: Public Domain",
+      "checked_at": "2026-12-30T06:57:21.227969+00:00",
+      "updated": "2024-02-15T15:13:58.117Z"
+    },
+    "counts": {
+      "wrist_xray_bone_fracture": 13447,
+      "wrist_xray_no_visible_fracture": 5657
+    },
+    "saved": 3600,
+    "rejected": {}
+  },
+  "nih": {
+    "key": "nih",
+    "receipt": {
+      "ref": "khanfashee/nih-chest-x-ray-14-224x224-resized",
+      "version": 3,
+      "licence_seen": "CC0: Public Domain",
+      "checked_at": "2026-12-29T19:06:05.211190+00:00",
+      "updated": "2020-07-08T09:36:37.193Z"
+    },
+    "counts": {
+      "chest_xray_cardiomegaly": 1094,
+      "chest_xray_no_finding": 60412,
+      "chest_xray_hernia": 110,
+      "chest_xray_infiltration": 9551,
+      "chest_xray_nodule": 2706,
+      "chest_xray_emphysema": 895,
+      "chest_xray_effusion": 3959,
+      "chest_xray_atelectasis": 4212,
+      "chest_xray_pleural_thickening": 1127,
+      "chest_xray_pneumothorax": 2199,
+      "chest_xray_mass": 2138,
+      "chest_xray_fibrosis": 727,
+      "chest_xray_consolidation": 1314,
+      "chest_xray_edema": 634,
+      "chest_xray_pneumonia": 307
+    },
+    "saved": 18808,
+    "rejected": {
+      "repeated_pixels": 1
+    }
+  },
+  "mri": {
+    "key": "mri",
+    "receipt": {
+      "ref": "orvile/brain-tumor-dataset",
+      "version": 2,
+      "licence_seen": "Attribution 4.0 International (CC BY 4.0)",
+      "checked_at": "2026-12-29T16:26:21.424698+00:00",
+      "updated": "2025-04-17T06:45:15.307Z"
+    },
+    "counts": {
+      "brain_mri_glioma": 1621,
+      "brain_mri_meningioma": 1645,
+      "brain_mri_no_tumor": 2000,
+      "brain_mri_pituitary_tumor": 1757
+    },
+    "saved": 6597,
+    "rejected": {
+      "repeated_pixels": 426
+    }
+  },
+  "kidney": {
+    "key": "kidney",
+    "receipt": {
+      "ref": "nazmul0087/ct-kidney-dataset-normal-cyst-tumor-and-stone",
+      "version": 1,
+      "licence_seen": "Attribution 4.0 International (CC BY 4.0)",
+      "checked_at": "2026-12-29T20:04:14.192601+00:00",
+      "updated": "2021-11-01T05:06:16.863Z"
+    },
+    "counts": {
+      "kidney_ct_cyst": 3709,
+      "kidney_ct_normal": 5077,
+      "kidney_ct_stone": 1377,
+      "kidney_ct_tumor": 2283
+    },
+    "saved": 6760,
+    "rejected": {
+      "repeated_pixels": 132
+    }
+  },
+  "knee": {
+    "key": "knee",
+    "receipt": {
+      "ref": "orvile/digital-knee-x-ray-images",
+      "version": 2,
+      "licence_seen": "Attribution 4.0 International (CC BY 4.0)",
+      "checked_at": "2026-12-29T20:11:36.307021+00:00",
+      "updated": "2025-04-09T11:27:59.437Z"
+    },
+    "counts": {
+      "knee_xray_oa_grade_0_normal": 514,
+      "knee_xray_oa_grade_1_doubtful": 477,
+      "knee_xray_oa_grade_2_mild": 232,
+      "knee_xray_oa_grade_3_moderate": 221,
+      "knee_xray_oa_grade_4_severe": 206
+    },
+    "saved": 1579,
+    "rejected": {
+      "repeated_pixels": 71
+    }
+  },
+  "dental": {
+    "key": "dental",
+    "receipt": {
+      "ref": "orvile/dental-opg-kennedy-dataset",
+      "version": 1,
+      "licence_seen": "Attribution 4.0 International (CC BY 4.0)",
+      "checked_at": "2026-12-29T16:34:12.457838+00:00",
+      "updated": "2025-04-01T20:09:36.887Z"
+    },
+    "counts": {
+      "dental_opg_not_free_center_max": 53,
+      "dental_opg_not_free_mand": 429,
+      "dental_opg_free_l_mand": 119,
+      "dental_opg_not_free_max": 353,
+      "dental_opg_broken_root": 582,
+      "dental_opg_free_r_max": 63,
+      "dental_opg_periodontally_compromised_tooth": 255,
+      "dental_opg_free_r_mand": 122,
+      "dental_opg_free_l_max": 72,
+      "dental_opg_not_free_center_mand": 15
+    },
+    "saved": 2060,
+    "rejected": {}
+  },
+  "mammogram": {
+    "key": "mammogram",
+    "receipt": {
+      "ref": "orvile/aisslab-breast-cancer-dataset",
+      "version": 1,
+      "licence_seen": "Attribution 4.0 International (CC BY 4.0)",
+      "checked_at": "2026-12-29T16:43:32.533482+00:00",
+      "updated": "2025-04-11T23:03:32.793Z"
+    },
+    "counts": {
+      "breast_mammogram_normal": 100,
+      "breast_mammogram_bi_rads_5": 46,
+      "breast_mammogram_bi_rads_4": 54,
+      "breast_mammogram_bi_rads_3": 48,
+      "breast_mammogram_bi_rads_2": 18
+    },
+    "saved": 261,
+    "rejected": {}
+  },
+  "breast": {
+    "key": "breast",
+    "receipt": {
+      "ref": "orvile/bus-bra-a-breast-ultrasound-dataset",
+      "version": 2,
+      "licence_seen": "Other (specified in description)",
+      "checked_at": "2026-12-29T16:47:14.135415+00:00",
+      "updated": "2025-07-07T20:08:41.847Z"
+    },
+    "counts": {
+      "breast_ultrasound_malignant_invasive_ductal_carcinoma": 520,
+      "breast_ultrasound_benign_fibroadenoma": 835,
+      "breast_ultrasound_benign_hyperplasia": 31,
+      "breast_ultrasound_malignant_invasive_lobular_carcinoma": 42,
+      "breast_ultrasound_benign_intraductal_papilloma": 41,
+      "breast_ultrasound_malignant_phyllodes_tumor": 3,
+      "breast_ultrasound_malignant_papillary_carcinoma": 11,
+      "breast_ultrasound_benign_fibrocystic_changes": 106,
+      "breast_ultrasound_benign_sclerosing_adenosis": 37,
+      "breast_ultrasound_benign_mastitis": 10,
+      "breast_ultrasound_benign_lipoma": 17,
+      "breast_ultrasound_benign_cyst": 142,
+      "breast_ultrasound_benign_hamartoma": 7,
+      "breast_ultrasound_malignant_adenocarcinoma": 5,
+      "breast_ultrasound_benign_galactocele": 2,
+      "breast_ultrasound_benign_proliferative_lesions": 6,
+      "breast_ultrasound_malignant_mucinous_carcinoma": 8,
+      "breast_ultrasound_benign_phyllodes_tumor": 10,
+      "breast_ultrasound_benign_ductal_hyperplasia": 2,
+      "breast_ultrasound_malignant_lymphoma": 6,
+      "breast_ultrasound_malignant_lobular_carcinoma_in_situ": 4,
+      "breast_ultrasound_malignant_ductal_carcinoma_in_situ": 4,
+      "breast_ultrasound_benign_fat_necrosis": 8,
+      "breast_ultrasound_benign_lymph_node": 2,
+      "breast_ultrasound_malignant_medullary_carcinoma": 4,
+      "breast_ultrasound_benign_metaplasia_apocrina": 6,
+      "breast_ultrasound_benign_fibrosis": 2,
+      "breast_ultrasound_benign_lobular_atrophy": 2,
+      "breast_ultrasound_benign_duct_ectasia": 2
+    },
+    "saved": 1857,
+    "rejected": {}
+  },
+  "fetal": {
+    "key": "fetal",
+    "receipt": {
+      "ref": "aliiahmadd/fetal-planes-zenodo",
+      "version": 1,
+      "licence_seen": "Apache 2.0",
+      "checked_at": "2026-12-29T16:48:45.619138+00:00",
+      "updated": "2026-09-13T11:35:42.587Z"
+    },
+    "counts": {
+      "ultrasound_maternal_cervix": 1626,
+      "ultrasound_fetal_abdomen": 711,
+      "ultrasound_fetal_brain_trans_thalamic": 1638,
+      "ultrasound_fetal_brain_trans_cerebellum": 714,
+      "ultrasound_fetal_femur": 1040,
+      "ultrasound_fetal_thorax": 1718,
+      "ultrasound_fetal_brain_trans_ventricular": 597
+    },
+    "saved": 7678,
+    "rejected": {
+      "repeated_pixels": 366
+    }
+  },
+  "ovary": {
+    "key": "ovary",
+    "receipt": {
+      "ref": "orvile/mmotu-ovarian-ultrasound-images-dataset",
+      "version": 1,
+      "licence_seen": "Attribution 4.0 International (CC BY 4.0)",
+      "checked_at": "2026-12-29T16:58:22.916510+00:00",
+      "updated": "2025-04-12T17:20:40.477Z"
+    },
+    "counts": {
+      "ovarian_ultrasound_normal": 267,
+      "ovarian_ultrasound_theca_cell_tumor": 88,
+      "ovarian_ultrasound_serous_cystadenoma": 219,
+      "ovarian_ultrasound_high_grade_serous": 53,
+      "ovarian_ultrasound_mucinous_cystadenoma": 104,
+      "ovarian_ultrasound_teratoma": 336,
+      "ovarian_ultrasound_endometrioma": 336,
+      "ovarian_ultrasound_simple_cyst": 66
+    },
+    "saved": 1469,
+    "rejected": {}
+  },
+  "skin": {
+    "key": "skin",
+    "receipt": {
+      "ref": "mahdavi1202/skin-cancer",
+      "version": 1,
+      "licence_seen": "Attribution 4.0 International (CC BY 4.0)",
+      "checked_at": "2026-12-29T16:59:49.622597+00:00",
+      "updated": "2023-10-24T15:20:06.65Z"
+    },
+    "counts": {
+      "skin_photo_nevus": 244,
+      "skin_photo_basal_cell_carcinoma": 845,
+      "skin_photo_actinic_keratosis": 730,
+      "skin_photo_seborrheic_keratosis": 235,
+      "skin_photo_squamous_cell_carcinoma": 192,
+      "skin_photo_melanoma": 52
+    },
+    "saved": 2282,
+    "rejected": {
+      "repeated_pixels": 16
+    }
+  },
+  "fundus": {
+    "key": "fundus",
+    "receipt": {
+      "ref": "andrewmvd/retinal-disease-classification",
+      "version": 1,
+      "licence_seen": "Other (specified in description)",
+      "checked_at": "2026-12-29T17:11:38.449881+00:00",
+      "updated": "2021-08-16T10:23:33.073Z"
+    },
+    "counts": {
+      "fundus_diabetic_retinopathy": 401,
+      "fundus_epiretinal_membrane": 15,
+      "fundus_no_finding": 669,
+      "fundus_drusen": 152,
+      "fundus_optic_disc_cupping": 155,
+      "fundus_age_related_macular_degeneration": 69,
+      "fundus_tessellation": 40,
+      "fundus_chorioretinitis": 34,
+      "fundus_retinal_traction": 11,
+      "fundus_media_haze": 315,
+      "fundus_optic_disc_edema": 81,
+      "fundus_central_retinal_vein_occlusion": 42,
+      "fundus_retinal_pigment_epithelium_changes": 23,
+      "fundus_preretinal_hemorrhage": 2,
+      "fundus_central_serous_retinopathy": 54,
+      "fundus_myopia": 75,
+      "fundus_branch_retinal_vein_occlusion": 82,
+      "fundus_parafoveal_telangiectasia": 12,
+      "fundus_asteroid_hyalosis": 12,
+      "fundus_macular_hole": 7,
+      "fundus_retinitis": 67,
+      "fundus_myelinated_nerve_fibers": 1,
+      "fundus_anterior_ischemic_optic_neuropathy": 19,
+      "fundus_central_retinal_artery_occlusion": 3,
+      "fundus_optic_disc_pallor": 44,
+      "fundus_macular_scar": 12,
+      "fundus_post_traumatic_choroidal_rupture": 4,
+      "fundus_exudation": 8,
+      "fundus_retinitis_pigmentosa": 8,
+      "fundus_branch_retinal_artery_occlusion": 2,
+      "fundus_cystoid_macular_edema": 3,
+      "fundus_optociliary_shunt": 4,
+      "fundus_hemorrhagic_pigment_epithelial_detachment": 1,
+      "fundus_plaque": 1,
+      "fundus_cotton_wool_spots": 4,
+      "fundus_laser_scars": 12,
+      "fundus_vasculitis": 2,
+      "fundus_optic_disc_pit_maculopathy": 1,
+      "fundus_tilted_disc": 2,
+      "fundus_tortuous_vessels": 1,
+      "fundus_hemorrhagic_retinopathy": 1
+    },
+    "saved": 2451,
+    "rejected": {}
+  },
+  "oct": {
+    "key": "oct",
+    "receipt": {
+      "ref": "zyanislam/kermany-retinal-oct-v3-256",
+      "version": 1,
+      "licence_seen": "Attribution 4.0 International (CC BY 4.0)",
+      "checked_at": "2026-12-29T20:18:36.796652+00:00",
+      "updated": "2026-10-25T11:39:05.7Z"
+    },
+    "counts": {
+      "retina_oct_choroidal_neovascularization": 37455,
+      "retina_oct_diabetic_macular_edema": 11598,
+      "retina_oct_drusen": 8866,
+      "retina_oct_normal": 51390
+    },
+    "saved": 7200,
+    "rejected": {
+      "repeated_pixels": 67
+    }
+  },
+  "octdl": {
+    "key": "octdl",
+    "receipt": {
+      "ref": "orvile/octdl-optical-coherence-tomography-dataset",
+      "version": 1,
+      "licence_seen": "Attribution 4.0 International (CC BY 4.0)",
+      "checked_at": "2026-12-29T17:47:48.618975+00:00",
+      "updated": "2025-03-21T20:03:55.19Z"
+    },
+    "counts": {
+      "retina_oct_age_related_macular_degeneration": 1231,
+      "retina_oct_diabetic_macular_edema": 147,
+      "retina_oct_epiretinal_membrane": 155,
+      "retina_oct_normal": 332,
+      "retina_oct_retinal_artery_occlusion": 22,
+      "retina_oct_retinal_vein_occlusion": 101,
+      "retina_oct_vitreomacular_interface_disease": 76
+    },
+    "saved": 2009,
+    "rejected": {
+      "repeated_pixels": 55
+    }
+  },
+  "blood": {
+    "key": "blood",
+    "receipt": {
+      "ref": "orvile/microscopic-peripheral-blood-cell-images",
+      "version": 1,
+      "licence_seen": "Attribution 4.0 International (CC BY 4.0)",
+      "checked_at": "2026-12-29T20:13:25.386183+00:00",
+      "updated": "2025-05-15T20:26:02.83Z"
+    },
+    "counts": {
+      "blood_smear_basophil": 1218,
+      "blood_smear_eosinophil": 3117,
+      "blood_smear_erythroblast": 1551,
+      "blood_smear_immature_granulocyte": 2895,
+      "blood_smear_lymphocyte": 1214,
+      "blood_smear_monocyte": 1420,
+      "blood_smear_neutrophil": 3329,
+      "blood_smear_platelet": 2348
+    },
+    "saved": 12596,
+    "rejected": {
+      "repeated_pixels": 8
+    }
+  },
+  "marrow": {
+    "key": "marrow",
+    "receipt": {
+      "ref": "andrewmvd/bone-marrow-cell-classification",
+      "version": 2,
+      "licence_seen": "Attribution 4.0 International (CC BY 4.0)",
+      "checked_at": "2026-12-29T22:27:07.013000+00:00",
+      "updated": "2022-01-23T17:28:17.03Z"
+    },
+    "counts": {
+      "bone_marrow_abnormal_eosinophil": 8,
+      "bone_marrow_basophil": 441,
+      "bone_marrow_fgc": 47,
+      "bone_marrow_hairy_cell": 409,
+      "bone_marrow_smudge_cell": 42,
+      "bone_marrow_immature_lymphocyte": 65,
+      "bone_marrow_promyelocyte": 11994,
+      "bone_marrow_plasma_cell": 7629,
+      "bone_marrow_proerythroblast": 2740,
+      "bone_marrow_segmented_neutrophil": 29424,
+      "bone_marrow_band_neutrophil": 9968,
+      "bone_marrow_myelocyte": 6557,
+      "bone_marrow_monocyte": 4040,
+      "bone_marrow_metamyelocyte": 3055,
+      "bone_marrow_lymphocyte": 26242,
+      "bone_marrow_eosinophil": 5883,
+      "bone_marrow_erythroblast": 27395,
+      "bone_marrow_blast": 11973
+    },
+    "saved": 22612,
+    "rejected": {
+      "repeated_pixels": 1
+    }
+  },
+  "cervix": {
+    "key": "cervix",
+    "receipt": {
+      "ref": "blank1508/mendeley-lbc-cervical-cancer",
+      "version": 2,
+      "licence_seen": "Attribution 4.0 International (CC BY 4.0)",
+      "checked_at": "2026-12-29T20:48:59.229248+00:00",
+      "updated": "2024-03-06T15:30:26.547Z"
+    },
+    "counts": {
+      "cervical_cytology_hsil": 163,
+      "cervical_cytology_lsil": 113,
+      "cervical_cytology_negative": 612,
+      "cervical_cytology_squamous_cell_carcinoma": 74
+    },
+    "saved": 962,
+    "rejected": {}
+  },
+  "gastric": {
+    "key": "gastric",
+    "receipt": {
+      "ref": "orvile/gastric-cancer-histopathology-tissue-image-dataset",
+      "version": 1,
+      "licence_seen": "Attribution 4.0 International (CC BY 4.0)",
+      "checked_at": "2026-12-29T20:56:51.708259+00:00",
+      "updated": "2025-04-09T08:58:09.527Z"
+    },
+    "counts": {
+      "gastric_histology_adipose": 3887,
+      "gastric_histology_debris": 3887,
+      "gastric_histology_lymphocytes": 3887,
+      "gastric_histology_mucus": 3887,
+      "gastric_histology_smooth_muscle": 3887,
+      "gastric_histology_normal_mucosa": 3887,
+      "gastric_histology_stroma": 3887,
+      "gastric_histology_tumor_epithelium": 3887
+    },
+    "saved": 14400,
+    "rejected": {
+      "repeated_pixels": 327
+    }
+  },
+  "colon": {
+    "key": "colon",
+    "receipt": {
+      "ref": "imrankhan77/nct-crc-he-100k",
+      "version": 1,
+      "licence_seen": "CC0: Public Domain",
+      "checked_at": "2026-12-29T21:48:29.485706+00:00",
+      "updated": "2021-12-07T11:56:35.33Z"
+    },
+    "counts": {
+      "colon_histology_adipose": 10407,
+      "colon_histology_debris": 11512,
+      "colon_histology_lymphocytes": 11557,
+      "colon_histology_mucus": 8896,
+      "colon_histology_smooth_muscle": 13536,
+      "colon_histology_normal_mucosa": 8763,
+      "colon_histology_stroma": 10446,
+      "colon_histology_tumor_epithelium": 14317
+    },
+    "saved": 14400,
+    "rejected": {}
+  },
+  "biopsy": {
+    "key": "biopsy",
+    "receipt": {
+      "ref": "orvile/ebhi-seg-colorectal-cancer",
+      "version": 1,
+      "licence_seen": "Attribution 4.0 International (CC BY 4.0)",
+      "checked_at": "2026-12-29T21:31:45.671010+00:00",
+      "updated": "2025-04-14T19:34:43.903Z"
+    },
+    "counts": {
+      "colorectal_biopsy_serrated_adenoma": 58,
+      "colorectal_biopsy_polyp": 474,
+      "colorectal_biopsy_normal": 76,
+      "colorectal_biopsy_low_grade_intraepithelial_neoplasia": 639,
+      "colorectal_biopsy_high_grade_intraepithelial_neoplasia": 186,
+      "colorectal_biopsy_adenocarcinoma": 795
+    },
+    "saved": 2227,
+    "rejected": {
+      "repeated_pixels": 1
+    }
+  },
+  "endoscopy": {
+    "key": "endoscopy",
+    "receipt": {
+      "ref": "tansyab1/hyperkvasir",
+      "version": 1,
+      "licence_seen": "Unknown",
+      "checked_at": "2026-12-29T21:33:14.095003+00:00",
+      "updated": "2021-02-10T11:26:25.47Z"
+    },
+    "counts": {
+      "endoscopy_barretts_esophagus": 41,
+      "endoscopy_barretts_short_segment": 53,
+      "endoscopy_esophagitis_a": 403,
+      "endoscopy_esophagitis_b_d": 260,
+      "endoscopy_pylorus": 999,
+      "endoscopy_retroflex_stomach": 764,
+      "endoscopy_z_line": 932,
+      "endoscopy_dyed_lifted_polyps": 1002,
+      "endoscopy_dyed_resection_margins": 989,
+      "endoscopy_bbps_0_1": 646,
+      "endoscopy_bbps_2_3": 1148,
+      "endoscopy_impacted_stool": 131,
+      "endoscopy_hemorrhoids": 6,
+      "endoscopy_colon_polyps": 1028,
+      "endoscopy_ulcerative_colitis_grade_0_1": 35,
+      "endoscopy_ulcerative_colitis_grade_1": 201,
+      "endoscopy_ulcerative_colitis_grade_1_2": 11,
+      "endoscopy_ulcerative_colitis_grade_2": 443,
+      "endoscopy_ulcerative_colitis_grade_2_3": 28,
+      "endoscopy_ulcerative_colitis_grade_3": 133,
+      "endoscopy_cecum": 1009,
+      "endoscopy_ileum": 9,
+      "endoscopy_retroflex_rectum": 391
+    },
+    "saved": 10662,
+    "rejected": {}
+  },
+  "gi": {
+    "key": "gi",
+    "receipt": {
+      "ref": "orvile/gastrovision-gastrointestinal-disease-detection",
+      "version": 1,
+      "licence_seen": "Attribution 4.0 International (CC BY 4.0)",
+      "checked_at": "2026-12-29T17:54:56.808844+00:00",
+      "updated": "2025-03-25T18:43:50.417Z"
+    },
+    "counts": {
+      "endoscopy_accessory_tools": 1266,
+      "endoscopy_angiectasia": 17,
+      "endoscopy_barretts_esophagus": 95,
+      "endoscopy_blood_in_lumen": 171,
+      "endoscopy_cecum": 113,
+      "endoscopy_colon_diverticula": 29,
+      "endoscopy_colon_polyps": 820,
+      "endoscopy_colorectal_cancer": 139,
+      "endoscopy_duodenal_bulb": 205,
+      "endoscopy_dyed_lifted_polyps": 141,
+      "endoscopy_dyed_resection_margins": 246,
+      "endoscopy_erythema": 15,
+      "endoscopy_esophageal_varices": 7,
+      "endoscopy_esophagitis": 107,
+      "endoscopy_gastric_polyps": 65,
+      "endoscopy_z_line": 330,
+      "endoscopy_ileocecal_valve": 200,
+      "endoscopy_mucosal_inflammation_large_bowel": 29,
+      "endoscopy_normal_esophagus": 140,
+      "endoscopy_normal_large_bowel_mucosa": 1467,
+      "endoscopy_normal_stomach": 969,
+      "endoscopy_pylorus": 393,
+      "endoscopy_resected_polyps": 92,
+      "endoscopy_resection_margins": 25,
+      "endoscopy_retroflex_rectum": 67,
+      "endoscopy_small_bowel_terminal_ileum": 846,
+      "endoscopy_ulcer": 6
+    },
+    "saved": 7999,
+    "rejected": {
+      "repeated_pixels": 1
+    }
+  },
+  "ear": {
+    "key": "ear",
+    "receipt": {
+      "ref": "ucimachinelearning/otoscopic-image-dataset",
+      "version": 1,
+      "licence_seen": "CC0: Public Domain",
+      "checked_at": "2026-12-29T18:03:41.211342+00:00",
+      "updated": "2025-03-21T15:37:16.823Z"
+    },
+    "counts": {
+      "otoscopy_acute_otitis_media": 600,
+      "otoscopy_cerumen_impaction": 600,
+      "otoscopy_chronic_otitis_media": 600,
+      "otoscopy_myringosclerosis": 600,
+      "otoscopy_normal": 600
+    },
+    "saved": 2922,
+    "rejected": {
+      "repeated_pixels": 78
+    }
+  }
+}

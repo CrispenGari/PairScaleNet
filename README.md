@@ -4,10 +4,11 @@ PairScaleNet is a lightweight convolutional neural network for **224 × 224 RGB 
 
 ### Notebooks
 
-| Notebook                                                            | Research question                                                                                                          |
-| ------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------- |
-| [Pneumonia classification benchmark](comparison/PairScaleNet.ipynb) | How do PairScaleNet-Small and PairScaleNet-Large compare with 4 established classifiers in accuracy, speed and model size? |
-| [Medical image pretraining](weights/PairScaleNet.ipynb)             | How can we train both variants on diverse medical images and reuse their learned features for other classification tasks?  |
+| Notebook                                                            | Research question or Description                                                                                                                                                                                                                                                                                               |
+| ------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| [Pneumonia classification benchmark](comparison/PairScaleNet.ipynb) | How do PairScaleNet-Small and PairScaleNet-Large compare with 4 established classifiers in accuracy, speed and model size?                                                                                                                                                                                                     |
+| [Medical image pretraining](weights/PairScaleNet.ipynb)             | How can we train both variants on diverse medical images and reuse their learned features for other classification tasks?                                                                                                                                                                                                      |
+| [MedicalAtlas Dataset](datasets/PairScaleNet_Medical_Atlas.ipynb)   | This notebook contains the images acquired from medical public repositories on Kaggle which will be used to train the model weights of `PairScaleNet`. The dataset will not be in this repository, it will be made available on Kaggle. Read the [ACKNOWLEDGEMENTS.md](datasets/MedicalAtlas/datasets/v1/ACKNOWLEDGEMENTS.md). |
 
 Open either notebook in Jupyter with a PyTorch and torchvision environment. For the benchmark, configure Kaggle access before running the download cells. For medical pretraining, point the data path to the prepared image folders.
 
@@ -21,8 +22,6 @@ Both variants use a convolutional stem, four stages of PairScaleBlocks, global a
 | PairScaleNet-Large | 32, 56, 112, 224   | 1, 2, 5, 3       |             768 |    0.30 |   1,797,353 |
 
 ¹ Counts include the single-output classifier used for binary pneumonia classification. Each additional output adds 513 parameters to Small and 769 to Large.
-
-### PairScaleBlock
 
 ### PairScaleBlock
 
