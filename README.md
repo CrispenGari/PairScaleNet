@@ -26,13 +26,13 @@ Both variants use a convolutional stem, four stages of PairScaleBlocks, global a
 
 Two successive 3 × 3 depthwise convolutions produce a local feature map $L$ and a wider-context map $C$. The block pools their absolute difference and learns a gate $g$ for each channel.
 
-$$
+```math
 g = \sigma\!\left(\operatorname{Conv}_{1\times1}\left(\operatorname{GAP}(|C-L|)\right)\right)
-$$
+```
 
-$$
+```math
 F = L + g \odot (C-L), \qquad Y = X + \operatorname{Mix}(F)
-$$
+```
 
 A gate near zero favours local detail. A gate near one favours wider context. The block then mixes channels with pointwise convolutions and adds the original input $X$ through a residual connection.
 
